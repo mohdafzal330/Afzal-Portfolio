@@ -1,5 +1,8 @@
 // Small CSS-animated illustrations for the project cards. Styles live under `.art-*` in index.css.
 const arts = {
+  agent: () => (
+    <div className="agent-flow"><i>Q</i><b>→</b><i>R</i><b>→</b><i>A</i></div>
+  ),
   studio: () => (
     <div className="nodes">{Array.from({ length: 6 }, (_, i) => <i key={i} />)}</div>
   ),

@@ -40,7 +40,7 @@ export const pillars = [
   { icon: "⌘", title: "Full‑stack delivery", text: "React, Angular, React Native on the front; .NET Core, Node, NestJS on the back." },
   { icon: "☁", title: "Cloud & scale", text: "Microservices, AWS & Azure, cost‑aware architecture that holds up under load." },
   { icon: "⛨", title: "Security first", text: "RBAC, multi‑tenant isolation, vulnerability remediation, HIPAA workflows." },
-  { icon: "✦", title: "AI‑native tooling", text: "Gen‑AI, agentic workflows and RAG pipelines built with Claude." },
+  { icon: "✦", title: "AI‑native tooling", text: "Gen‑AI agents and hybrid RAG pipelines built with LangChain, vector search and rank fusion." },
 ];
 
 // Bullet text supports **bold** markup.
@@ -163,6 +163,17 @@ export const featuredProject = {
 // `art` picks one of the animated illustrations in ProjectArt.jsx.
 export const projects = [
   {
+    art: "agent",
+    kind: "Personal · 2026",
+    title: "Agentic RAG Food Ordering Assistant",
+    description: "A LangChain agent that answers restaurant questions and places orders using tools, policy retrieval and live menu data.",
+    tech: ["LangChain", "Agentic RAG", "OpenAI", "Qdrant", "BM25", "RRF"],
+    links: [
+      { label: "Try the live app ↗", href: "https://agentic-rag-food-ordering.onrender.com" },
+      { label: "View source ↗", href: "https://github.com/mohdafzal330/agentic-rag-food-ordering" },
+    ],
+  },
+  {
     art: "studio",
     kind: "Lyric · 2025",
     title: "Studio42",
@@ -201,7 +212,7 @@ export const projects = [
 
 export const marquee = [
   "React", ".NET Core", "TypeScript", "Node.js", "AWS", "Azure", "NestJS", "Angular",
-  "C#", "Java", "MongoDB", "SQL Server", "System Design", "Distributed Systems", "Agentic AI", "RAG", "Embeddings", "Claude",
+  "C#", "Java", "MongoDB", "SQL Server", "System Design", "Distributed Systems", "Agentic AI", "LangChain", "LangGraph", "RAG", "BM25", "RRF", "Qdrant",
 ];
 
 // `wide` cards span two columns; order matters so rows fill evenly in the 3-column grid.
@@ -211,7 +222,7 @@ export const skillGroups = [
   { icon: "⚙", title: "Backend", items: [".NET Core", "C#", "ASP.NET MVC", "Node JS", "Express JS", "NestJS", "Java", "REST APIs", "LINQ"] },
   { icon: "☁", title: "Cloud & DevOps", items: ["AWS", "S3", "DynamoDB", "Azure", "Git", "Liquibase", "Snyk"] },
   { icon: "▤", title: "Data", items: ["SQL Server", "MongoDB", "DynamoDB", "Stored Procedures", "Schema Design"] },
-  { icon: "✦", title: "AI Engineering", wide: true, items: ["AI‑Native Software Engineering", "Gen‑AI", "Agentic AI", "RAG", "RAG Pipelines", "Embeddings", "Vector Search", "Token Optimization", "Prompt Engineering", "Claude"] },
+  { icon: "✦", title: "AI Engineering", wide: true, items: ["Generative AI", "AI Agents", "Agentic RAG", "LangChain", "LangGraph", "Tool Calling", "Hybrid Search", "Dense Retrieval", "BM25", "Reciprocal Rank Fusion (RRF)", "Vector Databases", "Qdrant", "OpenAI", "Embeddings", "Prompt Engineering", "Claude"] },
   { icon: "◎", title: "Craft", items: ["Data Structures", "Algorithms", "ADRs", "RBAC", "Mentoring", "Interviewing"] },
 ];
 

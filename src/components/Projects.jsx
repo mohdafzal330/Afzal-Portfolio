@@ -38,7 +38,7 @@ export default function Projects() {
       />
       <div className="projects">
         <FeaturedProject />
-        {projects.map(({ art, kind, title, description, tech }, i) => (
+        {projects.map(({ art, kind, title, description, tech, links }, i) => (
           <Reveal as="article" key={title} className="project" tilt delay={(i % 3) * 70}>
             <ProjectArt type={art} />
             <div className="project-body">
@@ -46,6 +46,9 @@ export default function Projects() {
               <h3>{title}</h3>
               <p>{description}</p>
               <Chips items={tech} />
+              {links?.map(({ label, href }) => (
+                <a key={href} href={href} target="_blank" rel="noopener" className="link">{label}</a>
+              ))}
             </div>
           </Reveal>
         ))}
