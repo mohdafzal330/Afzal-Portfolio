@@ -212,17 +212,19 @@ export const projects = [
 
 export const marquee = [
   "React", ".NET Core", "TypeScript", "Node.js", "AWS", "Azure", "NestJS", "Angular",
-  "C#", "Java", "MongoDB", "SQL Server", "System Design", "Distributed Systems", "Agentic AI", "LangChain", "LangGraph", "RAG", "BM25", "RRF", "Qdrant",
+  "C#", "Java 21", "Java 24", "Java 27", "Spring Boot", "MongoDB", "SQL Server", "System Design", "Distributed Systems", "Forward Deployed Engineering", "Agentic AI", "LangChain", "LangGraph", "RAG", "BM25", "RRF", "Qdrant",
 ];
 
 // `wide` cards span two columns; order matters so rows fill evenly in the 3-column grid.
 export const skillGroups = [
   { icon: "⬡", title: "System Design", wide: true, items: ["Distributed Systems", "Scalability", "High‑Concurrency Systems", "Resilient Systems", "Microservices", "Caching", "Load Balancing", "Event‑Driven Architecture"] },
   { icon: "◧", title: "Frontend", items: ["React JS", "Angular", "React Native", "TypeScript", "JavaScript", "Micro‑frontends"] },
-  { icon: "⚙", title: "Backend", items: [".NET Core", "C#", "ASP.NET MVC", "Node JS", "Express JS", "NestJS", "Java", "REST APIs", "LINQ"] },
+  { icon: "⚙", title: "Backend", items: [".NET Core", "C#", "ASP.NET MVC", "Node JS", "Express JS", "NestJS", "REST APIs", "LINQ"] },
+  { icon: "☕", title: "Java Full Stack", wide: true, items: ["Java 21", "Java 24", "Java 27", "Spring", "Spring Boot 3", "Spring Boot 4", "Spring MVC", "Spring Data JPA", "Hibernate", "AOP", "IoC Container", "Spring Security", "REST APIs"] },
   { icon: "☁", title: "Cloud & DevOps", items: ["AWS", "S3", "DynamoDB", "Azure", "Git", "Liquibase", "Snyk"] },
   { icon: "▤", title: "Data", items: ["SQL Server", "MongoDB", "DynamoDB", "Stored Procedures", "Schema Design"] },
   { icon: "✦", title: "AI Engineering", wide: true, items: ["Generative AI", "AI Agents", "Agentic RAG", "LangChain", "LangGraph", "Tool Calling", "Hybrid Search", "Dense Retrieval", "BM25", "Reciprocal Rank Fusion (RRF)", "Vector Databases", "Qdrant", "OpenAI", "Embeddings", "Prompt Engineering", "Claude"] },
+  { icon: "◈", title: "Forward Deployed Engineering", wide: true, items: ["Customer Discovery", "Solution Engineering", "Technical Stakeholder Collaboration", "Rapid Prototyping", "Production Integrations", "Deployment & Enablement", "Feedback‑Driven Iteration"] },
   { icon: "◎", title: "Craft", items: ["Data Structures", "Algorithms", "ADRs", "RBAC", "Mentoring", "Interviewing"] },
 ];
 
