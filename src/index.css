@@ -233,6 +233,7 @@ strong { color: var(--strong); font-weight: 600; }
 .c2 { top: 18%; right: -16%; animation-delay: -1.5s; }
 .c3 { bottom: 16%; left: -18%; animation-delay: -3s; }
 .c4 { bottom: 2%; right: -8%; animation-delay: -4.5s; }
+.c5 { top: 43%; right: -23%; animation-delay: -2.25s; }
 @keyframes float { 50% { transform: translateY(-12px); } }
 
 .scroll-hint {
@@ -581,7 +582,7 @@ a.company:hover { text-decoration: underline; }
   .timeline { padding-left: 26px; }
   .job-dot { left: -26px; }
   .float-chip { font-size: 11px; padding: 6px 10px; }
-  .c1 { left: -6%; } .c2 { right: -6%; } .c3 { left: -8%; } .c4 { right: -2%; }
+  .c1 { left: -6%; } .c2 { right: -6%; } .c3 { left: -8%; } .c4 { right: -2%; } .c5 { right: -8%; }
   .num { font-size: 38px; }
   .contact-card { padding: 56px 20px; }
   .copy-text { font-size: 14px; }

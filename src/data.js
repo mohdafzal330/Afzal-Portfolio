@@ -27,6 +27,7 @@ export const heroChips = [
   { icon: "◆", label: ".NET Core" },
   { icon: "☁", label: "AWS · Azure" },
   { icon: "✦", label: "Agentic AI" },
+  { icon: "☕", label: "Spring Boot 4" },
 ];
 
 export const stats = [
@@ -212,7 +213,7 @@ export const projects = [
 
 export const marquee = [
   "React", ".NET Core", "TypeScript", "Node.js", "AWS", "Azure", "NestJS", "Angular",
-  "C#", "Java 21", "Java 24", "Java 27", "Spring Boot", "Spring Boot 4", "MongoDB", "SQL Server", "System Design", "Distributed Systems", "Forward Deployed Engineering", "Agentic AI", "LangChain", "LangGraph", "RAG", "BM25", "RRF", "Qdrant",
+  "C#", "Java 21", "Java 24", "Java 27", "Spring Boot", "MongoDB", "SQL Server", "System Design", "Distributed Systems", "Forward Deployed Engineering", "Agentic AI", "LangChain", "LangGraph", "RAG", "BM25", "RRF", "Qdrant",
 ];
 
 // `wide` cards span two columns; order matters so rows fill evenly in the 3-column grid.
